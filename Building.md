@@ -1,6 +1,6 @@
 ## How to build core
 
-Mint Layer Core is written in rust and requires a little bit of setup to get to the point where you can build the project. Follow the steps outlined in the [substrate tutorial](https://substrate.dev/docs/en/knowledgebase/getting-started/) to get started.
+Mintlayer Core is written in rust and requires a little bit of setup to get to the point where you can build the project. Follow the steps outlined in the [substrate tutorial](https://substrate.dev/docs/en/knowledgebase/getting-started/) to get started.
 
 Once you're done with the rust setup clone this repo and you should be set to start development.
 
