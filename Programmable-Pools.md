@@ -5,7 +5,7 @@ Mintlayer blockchain is based on UTXO system to stay compatible with Bitcoin and
 
 ## Language
 
-Programmable Pool is and interface between UTXO system and Pallet Contract where executes WebAssembly smart contracts. These can potentially be written in any Turing-Complete programming language that compiles to web assembly. However, using a language that specifically targets this module will make things a lot easier. One such language is ink which is an eDSL that enables writing WebAssembly based smart contracts in the Rust programming language.
+Programmable Pool is and interface between UTXO system and Pallet Contract where executes WebAssembly smart contracts. These can potentially be written in any Turing-Complete programming language that compiles to web assembly. However, using a language that specifically targets this module will make things a lot easier. One such language is [ink!](https://github.com/paritytech/ink) which is an eDSL that enables writing WebAssembly based smart contracts in the Rust programming language.
 
 ## User
 
